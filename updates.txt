@@ -1,4 +1,3 @@
-Updated VSMP Launcher to v2.2.2
+Updated VSMP Launcher to v2.2.3
 
-> Added an option to return to main menu
-> Added survival2 mods (vc mod only for now)
+> Improved mod cleanup & stability 
