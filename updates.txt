@@ -1,3 +1,4 @@
 Updated VSMP Launcher to v2.2.3
 
 > Improved mod cleanup & stability 
+> Made the autolocator compatible with those who use installations
