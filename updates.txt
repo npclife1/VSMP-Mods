@@ -1,6 +1,7 @@
 Updated VSMP Launcher to v2.3
 
-> Reduced file size from 43.88 MB to 18.26 MB
+> Added persistent settings
 > Added cancel button
 > Added download speed label
+> Reduced file size from 43.88 MB to 18.26 MB
 > Improved multiple backend processes
