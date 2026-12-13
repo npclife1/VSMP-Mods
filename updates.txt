@@ -1,4 +1,4 @@
-Updated VSMP Launcher to v2.2.4
+Updated VSMP Launcher to v2.3
 
 > Reduced file size from 43.88 MB to 18.26 MB
 > Added cancel button
