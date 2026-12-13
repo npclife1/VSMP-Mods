@@ -1,3 +1,6 @@
-Updated VSMP Launcher to v2.2.3
+Updated VSMP Launcher to v2.2.4
 
-> Improved mod cleanup & stability 
+> Reduced file size from 43.88 MB to 18.26 MB
+> Added cancel button
+> Added download speed label
+> Improved multiple backend processes
